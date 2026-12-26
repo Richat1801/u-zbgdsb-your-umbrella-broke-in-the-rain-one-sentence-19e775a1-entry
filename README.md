@@ -1,0 +1,20 @@
+# Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse
+
+Entry for the make.fun bounty:
+https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1
+
+`main.ts` (Node 22+, standard library only, deterministic, no network) scores a
+bank of original one-sentence umbrella excuses against the published judge
+criteria — first-person excuse, shameless yet almost-reasonable premise,
+specific everyday detail, clean punchline, single sentence within 200
+characters — and writes the winning line to `/output/entry.txt`.
+
+Run it with:
+
+```sh
+node main.ts
+```
+
+Set `ENTRY_DEBUG=1` to print the full ranked candidate bank, and
+`ENTRY_OUTPUT=<path>` to write somewhere other than `/output/entry.txt`
+(useful for local testing).
